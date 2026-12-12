@@ -4,6 +4,6 @@
 
 Haotong Wen, Xiangkun Wang, Yi Xu, Haoyu Luo, Xiao Liu, Peng Zhou, Longkun Guo, and Kewen Liao.
 
-[Paper and supplementary material (PDF)](docs/LAF-extended.pdf). The supplementary material begins on PDF page 10.
+[Appendix (PDF)](appendix.pdf) · [Paper and appendix (PDF)](docs/LAF-extended.pdf)
 
 LAF uses old-task curvature to protect sharp directions and guide gradient updates along flatter directions within the protected subspace.
